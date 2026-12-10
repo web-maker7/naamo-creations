@@ -13,15 +13,14 @@ export const metadata: Metadata = {
 export default function ThankYouPage() {
   return (
     <main className="error-page">
-      <span className="eyebrow">
-        NAAMO CREATIONS
-      </span>
+      <span className="eyebrow">NAAMO CREATIONS</span>
 
-      <h1>THANK YOU<span>!</span></h1>
+      <h1>THANK YOU<span>.</span></h1>
 
       <p>
-        Your submission has been received.
-        We'll get back to you soon.
+        Thank you for choosing NAAMO CREATIONS.
+        We look forward to creating something special
+        for you.
       </p>
 
       <Link href="/" className="primary-button">
